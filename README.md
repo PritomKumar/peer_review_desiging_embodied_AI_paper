@@ -61,12 +61,12 @@ The system runs as two separate services that must both be started:
 Once both services are running, the backend is ready to receive speech, image, and spatial data from the Unity VR client and return the agent's synthesized behavior (speech + animation/movement instructions).
 
 ## Repository Structure
-
+```diagram
 ├── main.py # Main FastAPI service
 ├── main_ws.py # WebSocket service for real-time VR client communication
 ├── requirements.txt # Python dependencies
 └── ... # (add other relevant files/folders)
-
+```
 ## Disclaimer
 
 This code is provided for peer-review purposes as part of an anonymous submission. It may be incomplete relative to the final released version and is not intended for production use.
