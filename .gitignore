@@ -1,0 +1,16 @@
+*.pyc
+*.ipynb
+data/
+log/
+output/
+test/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+server_config/
+.venv
+data_/
+log_/
+output_/
+collected_data/*
+test/
